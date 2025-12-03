@@ -12,7 +12,7 @@
   "dependencies": {
     "@aws-sdk/client-cloudwatch": "^3.276.0",
     "@aws-sdk/client-cloudwatch-logs": "^3.276.0",
-    "aws-sdk": "^2.1321.0",
+    "aws-sdk": "^2.1692.0",
     "crypto": "^1.0.1",
     "zlib": "^1.0.5"
   },
